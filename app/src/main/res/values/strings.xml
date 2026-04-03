@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">RetroCalcApp</string>
+    <string name="theme_toggle">Alternar tema</string>
+</resources>
